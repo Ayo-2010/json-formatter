@@ -2,6 +2,14 @@
 
 A JSON formatter and validator with pretty printing, minifying and a collapsible tree view.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Pretty print with a 2 space, 4 space or minified indent setting
